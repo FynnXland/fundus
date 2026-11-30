@@ -1,6 +1,6 @@
 # Rechteprüfung Musik
 
-Stand 2026-11-29. 52777 Musikeinträge, davon 131 noch nicht geprüft.
+Stand 2026-11-30. 53010 Musikeinträge, davon 359 noch nicht geprüft.
 Eine CC-Lizenz bei Jamendo, im Internet Archive oder auf Commons ist eine Angabe des Hochladers. Diese Prüfung findet
 nur den offensichtlichen Fall: Der Titel ist ein bekanntes, noch geschütztes Lied (Urheber leben oder sind vor weniger
 als 70 Jahren gestorben), hochgeladen von jemandem, der nicht zu den Urhebern gehört. Grundlage ist MusicBrainz.
@@ -41,7 +41,7 @@ Bekannte Lieder mit vielen Aufnahmen. Sie erscheinen nicht im Katalog. Ist ein E
 | TRANS EUROPE EXPRESS | PATROUX | [Jamendo](https://www.jamendo.com/track/800960) | „Trans‐Europe Express“ von Ralf Hütter, Emil Schult, 122 Aufnahmen bei MusicBrainz | `openverse:audio/6d99f435-c874-42d0-b3c9-a062b300d8d1` |
 | You Rock My World | White Noise | [Jamendo](https://www.jamendo.com/track/961583) | „You Rock My World“ von Fred Jerkins, Rodney Jerkins, Michael Jackson, LaShawn Daniels, Nora Payne, 33 Aufnahmen bei MusicBrainz | `openverse:audio/c03bae4b-ba69-4c60-8b48-0c15d16fe8be` |
 
-## Zum Ansehen (462)
+## Zum Ansehen (464)
 
 Geschütztes Werk mit wenigen Aufnahmen oder ein Hinweis auf ein Cover. Sie bleiben im Katalog. Wer einen Treffer
 bestätigt, trägt die ID mit Grund in `data/gesperrt.json` ein.
@@ -505,8 +505,10 @@ bestätigt, trägt die ID mit Grund in `data/gesperrt.json` ein.
 | Rock | Michael Moore | [Jamendo](https://www.jamendo.com/track/40206) | „Rock“ von Domingo S. Ortiz, John Bell, Dave Schools, Todd Nance, Michael Houser, 22 Aufnahmen bei MusicBrainz | `openverse:audio/5de25dd1-47ec-4180-8814-d0cc3f77a9b4` |
 | rock | Blackpaper | [Jamendo](https://www.jamendo.com/track/160919) | „Rock“ von Domingo S. Ortiz, John Bell, Dave Schools, Todd Nance, Michael Houser, 22 Aufnahmen bei MusicBrainz | `openverse:audio/7eabb2cc-2957-47e0-9fed-593933741fb7` |
 | La La La song (Electronic beat time and dream sequence) | Lorenzo's Music | [Jamendo](https://www.jamendo.com/track/1574895) | „La La La Song“ von Vanessa Paradis, Gerry DeVeaux, 3 Aufnahmen bei MusicBrainz | `openverse:audio/864be72b-5e87-49c9-9d75-81ac02a3aed9` |
+| Stay together (Rock cover) | Applewise | [Jamendo](https://www.jamendo.com/track/540313) | Titel oder Beschreibung nennt ein Cover | `openverse:audio/88c9cd96-24ad-4941-8971-12191b27b37d` |
 | Rock | txm | [Jamendo](https://www.jamendo.com/track/185858) | „Rock“ von Domingo S. Ortiz, John Bell, Dave Schools, Todd Nance, Michael Houser, 22 Aufnahmen bei MusicBrainz | `openverse:audio/8af397e2-43ba-4506-9749-2849afe9c0e2` |
 | Rock | sergei | [Jamendo](https://www.jamendo.com/track/1039162) | „Rock“ von Domingo S. Ortiz, John Bell, Dave Schools, Todd Nance, Michael Houser, 22 Aufnahmen bei MusicBrainz | `openverse:audio/94a06228-0465-4d60-b4b4-ada5c86e1d19` |
+| Rock | Jeppoe | [Jamendo](https://www.jamendo.com/track/772731) | „Rock“ von Domingo S. Ortiz, John Bell, Dave Schools, Todd Nance, Michael Houser, 22 Aufnahmen bei MusicBrainz | `openverse:audio/aab78e53-eebb-420b-9691-f6ebf1635a7f` |
 | Space Rock | StatueOfDiveo | [Jamendo](https://www.jamendo.com/track/1130371) | „Space Rock“ von Rivers Cuomo, 3 Aufnahmen bei MusicBrainz | `openverse:audio/b3a90f6d-434c-4a6c-98e0-5940e5de9024` |
 | Rock and roll boy | SOB Pariassound | [Jamendo](https://www.jamendo.com/track/429907) | „Rock and Roll Boy“ von Jonathan Coulton, 3 Aufnahmen bei MusicBrainz | `openverse:audio/be1c1854-f1a8-472d-818e-802a36947ac2` |
 | hard rock | Theo Dege | [Jamendo](https://www.jamendo.com/track/315800) | „Hard Rock“ von Jean-Luc de Meyer, Richard Jonckheere, Daniel Bressanutti, Patrick Codenys, 3 Aufnahmen bei MusicBrainz | `openverse:audio/fc5e135d-5792-43e4-bead-6fd94ae7e0bc` |
