@@ -1,11 +1,11 @@
 # Rechteprüfung Musik
 
-Stand 2026-11-30. 53010 Musikeinträge, davon 359 noch nicht geprüft.
+Stand 2026-12-01. 53808 Musikeinträge, davon 136 noch nicht geprüft.
 Eine CC-Lizenz bei Jamendo, im Internet Archive oder auf Commons ist eine Angabe des Hochladers. Diese Prüfung findet
 nur den offensichtlichen Fall: Der Titel ist ein bekanntes, noch geschütztes Lied (Urheber leben oder sind vor weniger
 als 70 Jahren gestorben), hochgeladen von jemandem, der nicht zu den Urhebern gehört. Grundlage ist MusicBrainz.
 
-## Ausgeblendet (28)
+## Ausgeblendet (32)
 
 Bekannte Lieder mit vielen Aufnahmen. Sie erscheinen nicht im Katalog. Ist ein Eintrag doch in Ordnung, die ID in
 `crawler/config.json` unter `"rechte": { "freigegeben": [] }` eintragen.
@@ -31,6 +31,7 @@ Bekannte Lieder mit vielen Aufnahmen. Sie erscheinen nicht im Katalog. Ist ein E
 | State Trooper | Know Your Product | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:State_Trooper.ogg) | „State Trooper“ von Bruce Springsteen, 161 Aufnahmen bei MusicBrainz | `commonsaudio:16493069` |
 | The Marines' Hymn (arr. D. Hunsberger for wind ensemble) | United States Marine Band | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:The_Marines%27_Hymn_(arr._D._Hunsberger_for_wind_ensemble).opus) | „The Marines’ Hymn“ von [unknown], L. Z. Phillips, Jacques Offenbach, 32 Aufnahmen bei MusicBrainz | `commonsaudio:170266191` |
 | I Got Rhythm - Public Domain Day 2026 cover by Damien Riehl | Damien Riehl | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:I_Got_Rhythm_-_Public_Domain_Day_2026_cover_by_Damien_Riehl.opus) | „I Got Rhythm“ von Ira Gershwin, George Gershwin, 783 Aufnahmen bei MusicBrainz | `commonsaudio:199088350` |
+| You are the sunshine of my life | Czxttkl | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:You_are_the_sunshine_of_my_life.ogg) | „You Are the Sunshine of My Life“ von Stevie Wonder, 175 Aufnahmen bei MusicBrainz | `commonsaudio:20846887` |
 | Buttons and Bows | Bing Crosby | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Buttons_and_Bows.ogg) | „Buttons and Bows“ von Jay Livingston, Ray Evans, 35 Aufnahmen bei MusicBrainz | `commonsaudio:46563679` |
 | Anyone of US | ARDOSANT | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Anyone_of_US.ogg) | „Anyone of Us“ von Jörgen Elofsson, Per Magnusson, David Kreuger, 36 Aufnahmen bei MusicBrainz | `commonsaudio:5252848` |
 | Ain't misbehavin (Trumpet, E.-Piano) | DrTrumpet | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Ain%27t_misbehavin_(Trumpet,_E.-Piano).ogg) | „Ain’t Misbehavin’“ von Andy Razaf, Harry Brooks, Fats Waller, 819 Aufnahmen bei MusicBrainz | `commonsaudio:90158681` |
@@ -38,10 +39,13 @@ Bekannte Lieder mit vielen Aufnahmen. Sie erscheinen nicht im Katalog. Ist ein E
 | Ain't That A Kick In The Head | Kyle Dearn | [Internet Archive](https://archive.org/details/BFTG_250) | „Ain’t That a Kick in the Head“ von Jimmy Van Heusen, Sammy Cahn, 59 Aufnahmen bei MusicBrainz | `internetarchive:BFTG_250` |
 | Surf City (Battletoads Cover) | DEgITx | [Jamendo](https://www.jamendo.com/track/1494492) | „Surf City“ von Brian Wilson, Jan Berry, 274 Aufnahmen bei MusicBrainz | `openverse:audio/17828f08-1fa8-4b8d-ba16-6ce27bea2f8a` |
 | Jingle bell rock | MonacoLorenzo | [Jamendo](https://www.jamendo.com/track/1170300) | „Jingle Bell Rock“ von Joe Beal, Jim Boothe, 324 Aufnahmen bei MusicBrainz | `openverse:audio/22a0cd91-ad66-4c36-ac70-c6d7a3b5c47d` |
+| The return of the king | zero-project | [Jamendo](https://www.jamendo.com/track/1901345) | „The Return of the King“ von J.R.R. Tolkien, 618 Aufnahmen bei MusicBrainz | `openverse:audio/5f49e44a-f2bb-478c-8405-d2135485873e` |
 | TRANS EUROPE EXPRESS | PATROUX | [Jamendo](https://www.jamendo.com/track/800960) | „Trans‐Europe Express“ von Ralf Hütter, Emil Schult, 122 Aufnahmen bei MusicBrainz | `openverse:audio/6d99f435-c874-42d0-b3c9-a062b300d8d1` |
+| let it rock | Kate Orange | [Jamendo](https://www.jamendo.com/track/1114318) | „Let It Rock“ von Chuck Berry, 276 Aufnahmen bei MusicBrainz | `openverse:audio/a5e066ce-1ccb-47fc-a4e7-84982790c582` |
 | You Rock My World | White Noise | [Jamendo](https://www.jamendo.com/track/961583) | „You Rock My World“ von Fred Jerkins, Rodney Jerkins, Michael Jackson, LaShawn Daniels, Nora Payne, 33 Aufnahmen bei MusicBrainz | `openverse:audio/c03bae4b-ba69-4c60-8b48-0c15d16fe8be` |
+| Forgiven Not Forgotten | Jahzzar | [Jamendo](https://www.jamendo.com/track/1181204) | „Forgiven, Not Forgotten“ von Sharon Corr, Jim Corr, Caroline Corr, Andrea Corr, 29 Aufnahmen bei MusicBrainz | `openverse:audio/c699563e-7ec9-4e19-a7c5-14b08e5fbc0a` |
 
-## Zum Ansehen (464)
+## Zum Ansehen (471)
 
 Geschütztes Werk mit wenigen Aufnahmen oder ein Hinweis auf ein Cover. Sie bleiben im Katalog. Wer einen Treffer
 bestätigt, trägt die ID mit Grund in `data/gesperrt.json` ein.
@@ -91,6 +95,7 @@ bestätigt, trägt die ID mit Grund in `data/gesperrt.json` ein.
 | "Don't Mind The Rain" | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:%22Don%27t_Mind_The_Rain%22_Robert_English,_Parlophone_78rpm_Gramophone_Phonograph_Record_from_c._1923.oga) | „Don't Mind the Rain“ von Chester Conn, Ned Miller, 3 Aufnahmen bei MusicBrainz | `commonsaudio:148091244` |
 | That Old Gang of Mine | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:That_Old_Gang_of_Mine_-_Billy_Murray,_Ed_Smalle.flac) | „That Old Gang of Mine“ von Billy Rose, Mort Dixon, Ray Henderson, 10 Aufnahmen bei MusicBrainz | `commonsaudio:149646031` |
 | Sidewalk Talk | Lieberflusse | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Sidewalk_Talk.ogg) | „Sidewalk Talk“ von Madonna, 17 Aufnahmen bei MusicBrainz | `commonsaudio:14976606` |
+| Himno de España - La Marcha Granadera (José María Pemán) 1928 (COVER) ｜ Heil Ric | José María Pemán | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Himno_de_Espa%C3%B1a_-_La_Marcha_Granadera_(Jos%C3%A9_Mar%C3%ADa_Pem%C3%A1n)_1928_(COVER)_%EF%BD%9C_Heil_Ric.ogg) | Titel oder Beschreibung nennt ein Cover | `commonsaudio:154185499` |
 | Zeit zu gehn | Sselmer | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Zeit_zu_gehn.ogg) | „Zeit zu gehn“ von Matthias “Gonzo” Röhr, Stephan Weidner, 3 Aufnahmen bei MusicBrainz | `commonsaudio:15500562` |
 | Christmas symphony (1912 sound recording) | Recording: Prince's Orchestra Compostion: Franz Xaver Chwatal | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Christmas_symphony_(1912_sound_recording).mp3) | „Christmas Symphony“ von Joe Candullo, Charles Reade, Phil Perry, 3 Aufnahmen bei MusicBrainz | `commonsaudio:157017352` |
 | Tribute Dr Ephraim Amu - denyigba lõlõ | Komavo | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Tribute_Dr_Ephraim_Amu_-_denyigba_l%C3%B5l%C3%B5.ogg) | Titel oder Beschreibung nennt ein Cover | `commonsaudio:158910254` |
@@ -99,8 +104,10 @@ bestätigt, trägt die ID mit Grund in `data/gesperrt.json` ein.
 | Bandoneón | Poniol60 | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Bandone%C3%B3n.ogg) | „Suite Troileana: Bandoneón“ von Astor Piazzolla, 7 Aufnahmen bei MusicBrainz | `commonsaudio:16362056` |
 | "The Crane Dance" | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:The_Crane_Dance_by_Max_Almen_(1904).opus) | „The Crane Dance“ von Ludovico Einaudi, 6 Aufnahmen bei MusicBrainz | `commonsaudio:165006609` |
 | Christ Is Made the Sure Foundation (Westminster Abbey) | Redeemer Evangelical Lutheran Church | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Christ_Is_Made_the_Sure_Foundation_(Westminster_Abbey).mp3) | „Christ is made the sure foundation“ von [anonymous], Henry Purcell, Christopher Robinson, 7 Aufnahmen bei MusicBrainz | `commonsaudio:165630366` |
+| Ory's Creole Trombone | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Kid_Ory%27s_Sunshine_Orchestra_-_Ory%27s_Creole_Trombone.flac) | „Ory’s Creole Trombone“ von Kid Ory, 16 Aufnahmen bei MusicBrainz | `commonsaudio:166085536` |
 | Arpeggiator | Originally uploaded by Qnx (Transferred by clusternote ) | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Arpeggiator.ogg) | „Arpeggiator“ von Brendan Canty, Joe Lally, Ian MacKaye, Guy Picciotto, 14 Aufnahmen bei MusicBrainz | `commonsaudio:17579152` |
 | Star Sky | Qnx at English Wikipedia | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Star_Sky.ogg) | „Star Sky“ von Felicia Farerre, Thomas Bergersen, 9 Aufnahmen bei MusicBrainz | `commonsaudio:17917645` |
+| Heartaches (1929) | Homophon Company G.M.B.H. | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Heartaches_(1929).opus) | „Heartaches“ von John Klenner, Al Hoffman, 76 Aufnahmen bei MusicBrainz | `commonsaudio:190406429` |
 | Little Bitty Pretty One cover | Artemhao | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Little_Bitty_Pretty_One_cover.mid) | Titel oder Beschreibung nennt ein Cover | `commonsaudio:197808061` |
 | Källan | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:K%C3%A4llan_-_SMV_-_78F_0561B.wav) | „Källan“ von Anna von Hausswolff, 4 Aufnahmen bei MusicBrainz | `commonsaudio:203460520` |
 | Gökvalsen | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:G%C3%B6kvalsen_-_SMV_-_78F_0714A.wav) | „Gökvalsen“ von Johan Emanuel Jonasson, 4 Aufnahmen bei MusicBrainz | `commonsaudio:203460924` |
@@ -416,10 +423,13 @@ bestätigt, trägt die ID mit Grund in `data/gesperrt.json` ein.
 | Walking Along (ISRC USUAN1100020) | Kevin MacLeod | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Walking_Along_(ISRC_USUAN1100020).mp3) | „Walking Along“ von Buzz Willis, Hy Weiss, 9 Aufnahmen bei MusicBrainz | `commonsaudio:64757512` |
 | The Invisibles (The Internationale - English) | Nisha Duggal | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:The_Invisibles_(The_Internationale_-_English).opus) | „The Invisibles“ von Richard Oakes, Neil Codling, Brett Anderson, 3 Aufnahmen bei MusicBrainz | `commonsaudio:65367164` |
 | "Wilhelmus van Nassouwe" | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:United_States_Navy_Band_-_%22Het_Wilhelmus%22.wav) | „Wilhelmus van Nassouwe“ von Roger Lammens, [unknown], Marnix van St. Aldegonde, Jef Tinel, Adrianus Valerius, 18 Aufnahmen bei MusicBrainz | `commonsaudio:66883035` |
+| Handel - Messiah, Part 1 (Scherchen) - 10. For behold, darkness shall cover the earth | Hermann Scherchen, conductor; London Symphony Orchestra; London Philharmonic Choir; Margaret Ritchie, soprano; Constance | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Handel_-_Messiah,_Part_1_(Scherchen)_-_10._For_behold,_darkness_shall_cover_the_earth.ogg) | Titel oder Beschreibung nennt ein Cover | `commonsaudio:70137236` |
 | Государственный гимн Российской Федерации | Own work (сгенерированный в MuseScore аудиофайл); музыка А. В. Александрова | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B8%D0%BC%D0%BD_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8.ogg) | „Государственный гимн Российской Федерации“ von Александр Александров, Сергей Михалков, 6 Aufnahmen bei MusicBrainz | `commonsaudio:70808881` |
 | RW BIVINS - Halloween THEME SONG - Original Cover | RW BIVINS | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:RW_BIVINS_-_Halloween_THEME_SONG_-_Original_Cover.ogg) | Titel oder Beschreibung nennt ein Cover | `commonsaudio:73827210` |
 | Popular song (1931) | Unknown author Unknown author | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Popular_song_(1931).ogg) | „Popular Song“ von Priscilla Renea, Billboard, MIKA, Stephen Schwartz, 5 Aufnahmen bei MusicBrainz | `commonsaudio:74630704` |
+| Marcha Real (1915) | Banda española Odeon Barcelona | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Marcha_Real_(1915).ogg) | „Marcha real“ von Manuel de Espinosa de los Monteros, Bartolomé Pérez Casas, 17 Aufnahmen bei MusicBrainz | `commonsaudio:76753111` |
 | Ein Loch ist im Eimer | Text & Melodie: Volksgut; Satz und Tondatei: Rabanus Flavus (Peter Gerloff) | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Ein_Loch_ist_im_Eimer.mid) | „Ein Loch ist im Eimer“ von [traditional], Wilfried Witte, Helmut Niekamp, Lothar Nitschke, 3 Aufnahmen bei MusicBrainz | `commonsaudio:76946535` |
+| Harvest Hymn | Grantyny | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Harvest_Hymn.ogg) | „Harvest Hymn“ von Percy Grainger, 4 Aufnahmen bei MusicBrainz | `commonsaudio:7756582` |
 | Fantaisie-Impromptu | Herrmann Scholtz | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Fantaisie-Impromptu.mid) | „Fantaisie-Impromptu“ von André Jolivet, 3 Aufnahmen bei MusicBrainz | `commonsaudio:7869821` |
 | Taunt | Antediluvian67 | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Taunt.mid) | „Taunt“ von Wilbur Soot, Joe Goldsmith, 5 Aufnahmen bei MusicBrainz | `commonsaudio:8000861` |
 | Ragtime-nightingale | Johnny Wittwer, Joseph Lamb 1945 | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Ragtime-nightingale.ogg) | „Ragtime Nightingale“ von Joseph F. Lamb, 12 Aufnahmen bei MusicBrainz | `commonsaudio:84472778` |
@@ -511,4 +521,5 @@ bestätigt, trägt die ID mit Grund in `data/gesperrt.json` ein.
 | Rock | Jeppoe | [Jamendo](https://www.jamendo.com/track/772731) | „Rock“ von Domingo S. Ortiz, John Bell, Dave Schools, Todd Nance, Michael Houser, 22 Aufnahmen bei MusicBrainz | `openverse:audio/aab78e53-eebb-420b-9691-f6ebf1635a7f` |
 | Space Rock | StatueOfDiveo | [Jamendo](https://www.jamendo.com/track/1130371) | „Space Rock“ von Rivers Cuomo, 3 Aufnahmen bei MusicBrainz | `openverse:audio/b3a90f6d-434c-4a6c-98e0-5940e5de9024` |
 | Rock and roll boy | SOB Pariassound | [Jamendo](https://www.jamendo.com/track/429907) | „Rock and Roll Boy“ von Jonathan Coulton, 3 Aufnahmen bei MusicBrainz | `openverse:audio/be1c1854-f1a8-472d-818e-802a36947ac2` |
+| Rock all night | Blind Wind | [Jamendo](https://www.jamendo.com/track/997917) | „Rock All Night“ von Robin Zander, Mark Radice, Rick Nielsen, Bun E. Carlos, 3 Aufnahmen bei MusicBrainz | `openverse:audio/cd7f1fd5-0111-4068-a9d1-db9719e1d7da` |
 | hard rock | Theo Dege | [Jamendo](https://www.jamendo.com/track/315800) | „Hard Rock“ von Jean-Luc de Meyer, Richard Jonckheere, Daniel Bressanutti, Patrick Codenys, 3 Aufnahmen bei MusicBrainz | `openverse:audio/fc5e135d-5792-43e4-bead-6fd94ae7e0bc` |
