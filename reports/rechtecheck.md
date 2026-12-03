@@ -1,20 +1,24 @@
 # Rechteprüfung Musik
 
-Stand 2026-12-01. 53808 Musikeinträge, davon 136 noch nicht geprüft.
+Stand 2026-12-03. 54098 Musikeinträge, davon 136 noch nicht geprüft.
 Eine CC-Lizenz bei Jamendo, im Internet Archive oder auf Commons ist eine Angabe des Hochladers. Diese Prüfung findet
 nur den offensichtlichen Fall: Der Titel ist ein bekanntes, noch geschütztes Lied (Urheber leben oder sind vor weniger
 als 70 Jahren gestorben), hochgeladen von jemandem, der nicht zu den Urhebern gehört. Grundlage ist MusicBrainz.
 
-## Ausgeblendet (32)
+## Ausgeblendet (36)
 
 Bekannte Lieder mit vielen Aufnahmen. Sie erscheinen nicht im Katalog. Ist ein Eintrag doch in Ordnung, die ID in
 `crawler/config.json` unter `"rechte": { "freigegeben": [] }` eintragen.
 
 | Titel | Hochgeladen von | Quelle | Grund | ID |
 |---|---|---|---|---|
+| "Mother Goose" | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Sousa%27s_%22Mother_Goose%22_-_United_States_Marine_Band_(2016).ogg) | „Mother Goose“ von Ian Anderson, 22 Aufnahmen bei MusicBrainz | `commonsaudio:101163642` |
+| "The White Rose" | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Sousa%27s_%22The_White_Rose%22_-_United_States_Marine_Band_(2019).ogg) | „The White Rose“ von Glen Cook, 60 Aufnahmen bei MusicBrainz | `commonsaudio:101164207` |
 | The Marines' Hymn | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:The_Marines%27_Hymn_-_Concert_Band_-_United_States_Air_Force_Heritage_of_America_Band.mp3) | „The Marines’ Hymn“ von [unknown], L. Z. Phillips, Jacques Offenbach, 32 Aufnahmen bei MusicBrainz | `commonsaudio:107013374` |
 | National Emblem | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:National_Emblem_(2005)_-_Concert_Band_-_United_States_Air_Force_Heritage_of_America_Band.mp3) | „National Emblem“ von Bruce Broughton, Edwin Eugene Bagley, 42 Aufnahmen bei MusicBrainz | `commonsaudio:107013388` |
 | The Marines' Hymn | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:The_Marines%27_Hymn_-_Concert_Band_-_United_States_Air_Force_Band.mp3) | „The Marines’ Hymn“ von [unknown], L. Z. Phillips, Jacques Offenbach, 32 Aufnahmen bei MusicBrainz | `commonsaudio:107537189` |
+| "Mother Goose" | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Sousa%27s_%22Mother_Goose%22_-_United_States_Marine_Band_(2016).mp3) | „Mother Goose“ von Ian Anderson, 22 Aufnahmen bei MusicBrainz | `commonsaudio:107647834` |
+| "The White Rose" | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Sousa%27s_%22The_White_Rose%22_-_United_States_Marine_Band_(2019).mp3) | „The White Rose“ von Glen Cook, 60 Aufnahmen bei MusicBrainz | `commonsaudio:107648220` |
 | Maggie Mae | Melody: traditional; setting & sound file: Rabanus Flavus (Peter Gerloff) | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Maggie_Mae.mid) | „Maggie Mae“ von Ringo Starr, Paul McCartney, John Lennon, George Harrison, 68 Aufnahmen bei MusicBrainz | `commonsaudio:109719840` |
 | Over the Hills and Far Away | Melody: trad.; setting & sound file: Rabanus Flavus (Peter Gerloff) | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Over_the_Hills_and_Far_Away.mid) | „Over the Hills and Far Away“ von Robert Plant, Jimmy Page, 437 Aufnahmen bei MusicBrainz | `commonsaudio:110982011` |
 | Video Killed the Radio Star (Start) | GraceKelly | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Video_Killed_the_Radio_Star_(Start).ogg) | „Video Killed the Radio Star“ von Geoff Downes, Trevor Horn, Bruce Woolley, 169 Aufnahmen bei MusicBrainz | `commonsaudio:11715866` |
@@ -45,13 +49,16 @@ Bekannte Lieder mit vielen Aufnahmen. Sie erscheinen nicht im Katalog. Ist ein E
 | You Rock My World | White Noise | [Jamendo](https://www.jamendo.com/track/961583) | „You Rock My World“ von Fred Jerkins, Rodney Jerkins, Michael Jackson, LaShawn Daniels, Nora Payne, 33 Aufnahmen bei MusicBrainz | `openverse:audio/c03bae4b-ba69-4c60-8b48-0c15d16fe8be` |
 | Forgiven Not Forgotten | Jahzzar | [Jamendo](https://www.jamendo.com/track/1181204) | „Forgiven, Not Forgotten“ von Sharon Corr, Jim Corr, Caroline Corr, Andrea Corr, 29 Aufnahmen bei MusicBrainz | `openverse:audio/c699563e-7ec9-4e19-a7c5-14b08e5fbc0a` |
 
-## Zum Ansehen (471)
+## Zum Ansehen (477)
 
 Geschütztes Werk mit wenigen Aufnahmen oder ein Hinweis auf ein Cover. Sie bleiben im Katalog. Wer einen Treffer
 bestätigt, trägt die ID mit Grund in `data/gesperrt.json` ein.
 
 | Titel | Hochgeladen von | Quelle | Grund | ID |
 |---|---|---|---|---|
+| "Esprit de Corps" | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Sousa%27s_%22Esprit_de_Corps%22_-_United_States_Marine_Band_(2015).ogg) | „Esprit de Corps“ von Robert Jager, 4 Aufnahmen bei MusicBrainz | `commonsaudio:101163472` |
+| "The Boy Scouts of America" | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Sousa%27s_%22The_Boy_Scouts_of_America%22_-_United_States_Marine_Band_(2018).ogg) | „The Boy Scouts of America“ von Pete Wiggs, Bob Stanley, 4 Aufnahmen bei MusicBrainz | `commonsaudio:101164177` |
+| "Flags of Freedom" | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Sousa%27s_%22Flags_of_Freedom%22_-_United_States_Marine_Band_(2019).ogg) | „Flags of Freedom“ von Neil Young, 5 Aufnahmen bei MusicBrainz | `commonsaudio:101164257` |
 | Cornelius | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Cornelius.mid) | „Cornelius“ von SBCR, 8 Aufnahmen bei MusicBrainz | `commonsaudio:1012858` |
 | I'm a Member of the Midnight Crew | Eddie Morton | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:I%27m_a_Member_of_the_Midnight_Crew.ogg) | „I’m a Member of the Midnight Crew“ von Jean Schwartz, William Jerome, 3 Aufnahmen bei MusicBrainz | `commonsaudio:101516472` |
 | The-time-will-come | Complex Numbers | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:The-time-will-come.flac) | „The Time Will Come“ von Lee Kerslake, Ken Hensley, Mick Box, David Byron, 6 Aufnahmen bei MusicBrainz | `commonsaudio:102060668` |
@@ -60,6 +67,9 @@ bestätigt, trägt die ID mit Grund in `data/gesperrt.json` ein.
 | Dawn Song | Louis Lavater (1867-1953) | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Dawn_Song.mid) | „Dawn Song“ von Peter Sinfield, Robert Fripp, 9 Aufnahmen bei MusicBrainz | `commonsaudio:105657303` |
 | Glädjens blomster | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Gl%C3%A4djens_blomster_-_SMV_-_SVA_BB_5466_14.wav) | „Glädjens blomster“ von [traditional], Hugo Alfvén, 4 Aufnahmen bei MusicBrainz | `commonsaudio:106237940` |
 | The Army Goes Rolling Along | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:The_Army_Goes_Rolling_Along_-_Concert_Band_-_United_States_Air_Force_Band.mp3) | „The Army Goes Rolling Along“ von Harold Arberg, Edmund Louis Gruber, 7 Aufnahmen bei MusicBrainz | `commonsaudio:107537188` |
+| "Esprit de Corps" | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Sousa%27s_%22Esprit_de_Corps%22_-_United_States_Marine_Band_(2015).mp3) | „Esprit de Corps“ von Robert Jager, 4 Aufnahmen bei MusicBrainz | `commonsaudio:107647757` |
+| "The Boy Scouts of America" | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Sousa%27s_%22The_Boy_Scouts_of_America%22_-_United_States_Marine_Band_(2018).mp3) | „The Boy Scouts of America“ von Pete Wiggs, Bob Stanley, 4 Aufnahmen bei MusicBrainz | `commonsaudio:107648190` |
+| "Flags of Freedom" | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Sousa%27s_%22Flags_of_Freedom%22_-_United_States_Marine_Band_(2019).mp3) | „Flags of Freedom“ von Neil Young, 5 Aufnahmen bei MusicBrainz | `commonsaudio:107648243` |
 | "Ethiopia Rag" | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:%22Ethiopia_Rag%22_(1909),_by_Joseph_F._Lamb.mid) | „Ethiopia Rag“ von Joseph F. Lamb, 3 Aufnahmen bei MusicBrainz | `commonsaudio:108276936` |
 | "Ethiopia Rag" | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:%22Ethiopia_Rag%22_(1909),_by_Joseph_F._Lamb.mp3) | „Ethiopia Rag“ von Joseph F. Lamb, 3 Aufnahmen bei MusicBrainz | `commonsaudio:108276940` |
 | 05-8-minutes-igor-nikolaev-trace-cover | Complex Numbers | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:05-8-minutes-igor-nikolaev-trace-cover.flac) | Titel oder Beschreibung nennt ein Cover | `commonsaudio:113321238` |
