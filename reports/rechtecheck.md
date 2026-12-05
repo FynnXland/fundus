@@ -1,6 +1,6 @@
 # Rechteprüfung Musik
 
-Stand 2026-12-04. 54103 Musikeinträge, davon 136 noch nicht geprüft.
+Stand 2026-12-05. 54095 Musikeinträge, davon 136 noch nicht geprüft.
 Eine CC-Lizenz bei Jamendo, im Internet Archive oder auf Commons ist eine Angabe des Hochladers. Diese Prüfung findet
 nur den offensichtlichen Fall: Der Titel ist ein bekanntes, noch geschütztes Lied (Urheber leben oder sind vor weniger
 als 70 Jahren gestorben), hochgeladen von jemandem, der nicht zu den Urhebern gehört. Grundlage ist MusicBrainz.
@@ -49,7 +49,7 @@ Bekannte Lieder mit vielen Aufnahmen. Sie erscheinen nicht im Katalog. Ist ein E
 | You Rock My World | White Noise | [Jamendo](https://www.jamendo.com/track/961583) | „You Rock My World“ von Fred Jerkins, Rodney Jerkins, Michael Jackson, LaShawn Daniels, Nora Payne, 33 Aufnahmen bei MusicBrainz | `openverse:audio/c03bae4b-ba69-4c60-8b48-0c15d16fe8be` |
 | Forgiven Not Forgotten | Jahzzar | [Jamendo](https://www.jamendo.com/track/1181204) | „Forgiven, Not Forgotten“ von Sharon Corr, Jim Corr, Caroline Corr, Andrea Corr, 29 Aufnahmen bei MusicBrainz | `openverse:audio/c699563e-7ec9-4e19-a7c5-14b08e5fbc0a` |
 
-## Zum Ansehen (477)
+## Zum Ansehen (476)
 
 Geschütztes Werk mit wenigen Aufnahmen oder ein Hinweis auf ein Cover. Sie bleiben im Katalog. Wer einen Treffer
 bestätigt, trägt die ID mit Grund in `data/gesperrt.json` ein.
@@ -61,7 +61,6 @@ bestätigt, trägt die ID mit Grund in `data/gesperrt.json` ein.
 | "Flags of Freedom" | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Sousa%27s_%22Flags_of_Freedom%22_-_United_States_Marine_Band_(2019).ogg) | „Flags of Freedom“ von Neil Young, 5 Aufnahmen bei MusicBrainz | `commonsaudio:101164257` |
 | Cornelius | unbekannt | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Cornelius.mid) | „Cornelius“ von SBCR, 8 Aufnahmen bei MusicBrainz | `commonsaudio:1012858` |
 | I'm a Member of the Midnight Crew | Eddie Morton | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:I%27m_a_Member_of_the_Midnight_Crew.ogg) | „I’m a Member of the Midnight Crew“ von Jean Schwartz, William Jerome, 3 Aufnahmen bei MusicBrainz | `commonsaudio:101516472` |
-| The-time-will-come | Complex Numbers | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:The-time-will-come.flac) | „The Time Will Come“ von Lee Kerslake, Ken Hensley, Mick Box, David Byron, 6 Aufnahmen bei MusicBrainz | `commonsaudio:102060668` |
 | Kol Dodi | Melody: from Israel; setting & sound file: Rabanus Flavus (Peter Gerloff) | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Kol_Dodi.mid) | „Kol Dodi“ von [traditional], Mordechai Ben David, 4 Aufnahmen bei MusicBrainz | `commonsaudio:102152649` |
 | Good-fairy-tales-karolina-trance-cover | Complex Numbers | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Good-fairy-tales-karolina-trance-cover.flac) | Titel oder Beschreibung nennt ein Cover | `commonsaudio:102597954` |
 | Dawn Song | Louis Lavater (1867-1953) | [Wikimedia Commons (Audio)](https://commons.wikimedia.org/wiki/File:Dawn_Song.mid) | „Dawn Song“ von Peter Sinfield, Robert Fripp, 9 Aufnahmen bei MusicBrainz | `commonsaudio:105657303` |

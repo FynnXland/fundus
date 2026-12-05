@@ -15,9 +15,9 @@
    "fehler": "cirrussearch-too-busy-error"
   },
   "timelapse": {
-   "offset": 2550,
-   "fertig": false,
-   "zuletzt": "2026-12-04T04:19:53.181Z"
+   "offset": 3000,
+   "fertig": true,
+   "zuletzt": "2026-12-05T11:58:22.930Z"
   },
   "slow motion": {
    "offset": 700,
@@ -35,14 +35,14 @@
    "zuletzt": "2026-11-26T21:31:05.888Z"
   },
   "river": {
-   "offset": 2550,
-   "fertig": false,
-   "zuletzt": "2026-12-04T04:19:56.046Z"
+   "offset": 3050,
+   "fertig": true,
+   "zuletzt": "2026-12-05T11:58:41.805Z"
   },
   "forest": {
-   "offset": 2550,
+   "offset": 3250,
    "fertig": false,
-   "zuletzt": "2026-12-04T04:19:59.300Z"
+   "zuletzt": "2026-12-05T11:59:22.076Z"
   },
   "clouds": {
    "offset": 2400,
@@ -80,9 +80,9 @@
    "zuletzt": "2026-11-26T21:31:31.762Z"
   },
   "fire": {
-   "offset": 2500,
+   "offset": 3250,
    "fertig": false,
-   "zuletzt": "2026-12-04T04:19:41.003Z"
+   "zuletzt": "2026-12-05T11:59:25.298Z"
   },
   "city traffic": {
    "offset": 150,
@@ -95,9 +95,9 @@
    "zuletzt": "2026-11-29T11:57:10.693Z"
   },
   "train": {
-   "offset": 2500,
+   "offset": 3250,
    "fertig": false,
-   "zuletzt": "2026-12-04T04:19:44.034Z"
+   "zuletzt": "2026-12-05T11:59:28.270Z"
   },
   "aircraft": {
    "offset": 1750,
@@ -105,9 +105,9 @@
    "zuletzt": "2026-12-03T02:14:10.362Z"
   },
   "birds": {
-   "offset": 2500,
-   "fertig": false,
-   "zuletzt": "2026-12-04T04:19:46.968Z"
+   "offset": 2850,
+   "fertig": true,
+   "zuletzt": "2026-12-05T11:57:40.840Z"
   },
   "wildlife": {
    "offset": 1250,
@@ -125,9 +125,9 @@
    "zuletzt": "2026-11-30T13:38:03.602Z"
   },
   "space": {
-   "offset": 2500,
+   "offset": 3200,
    "fertig": false,
-   "zuletzt": "2026-12-04T04:19:50.271Z"
+   "zuletzt": "2026-12-05T11:59:19.182Z"
   },
   "rocket launch": {
    "offset": 1300,
