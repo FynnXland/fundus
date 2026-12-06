@@ -40,9 +40,9 @@
    "zuletzt": "2026-12-05T11:58:41.805Z"
   },
   "forest": {
-   "offset": 3250,
+   "offset": 4500,
    "fertig": false,
-   "zuletzt": "2026-12-05T11:59:22.076Z"
+   "zuletzt": "2026-12-06T11:57:15.943Z"
   },
   "clouds": {
    "offset": 2400,
@@ -80,9 +80,9 @@
    "zuletzt": "2026-11-26T21:31:31.762Z"
   },
   "fire": {
-   "offset": 3250,
+   "offset": 4500,
    "fertig": false,
-   "zuletzt": "2026-12-05T11:59:25.298Z"
+   "zuletzt": "2026-12-06T11:57:18.918Z"
   },
   "city traffic": {
    "offset": 150,
@@ -95,9 +95,9 @@
    "zuletzt": "2026-11-29T11:57:10.693Z"
   },
   "train": {
-   "offset": 3250,
-   "fertig": false,
-   "zuletzt": "2026-12-05T11:59:28.270Z"
+   "offset": 3850,
+   "fertig": true,
+   "zuletzt": "2026-12-06T11:55:30.545Z"
   },
   "aircraft": {
    "offset": 1750,
@@ -125,9 +125,9 @@
    "zuletzt": "2026-11-30T13:38:03.602Z"
   },
   "space": {
-   "offset": 3200,
+   "offset": 4450,
    "fertig": false,
-   "zuletzt": "2026-12-05T11:59:19.182Z"
+   "zuletzt": "2026-12-06T11:57:13.201Z"
   },
   "rocket launch": {
    "offset": 1300,
