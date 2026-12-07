@@ -3,8 +3,8 @@
  "strang": {
   "weiter": null,
   "fertig": true,
-  "fertigAm": "2026-11-23",
-  "seiten": 35
+  "fertigAm": "2026-12-07",
+  "seiten": 36
  },
  "gesehen": {
   "ambulance|514619": "fuel:chapulina/Ambulance",
@@ -2648,6 +2648,40 @@
   "robotx_overcast_sky|1153238": "fuel:honuRobotics/robotx_overcast_sky",
   "std_cargo_container_40ft_on_wheels|33200": "fuel:jfrascon/std_cargo_container_40ft_on_wheels",
   "std_cargo_container_40ft_right_side_removed|23652": "fuel:jfrascon/std_cargo_container_40ft_right_side_removed",
-  "std_cargo_container_40ft_right_side_removed_on_wheels|27629": "fuel:jfrascon/std_cargo_container_40ft_right_side_removed_on_wheels"
+  "std_cargo_container_40ft_right_side_removed_on_wheels|27629": "fuel:jfrascon/std_cargo_container_40ft_right_side_removed_on_wheels",
+  "hollow cylinder v2|1029113": "fuel:jrivero/Hollow Cylinder v2",
+  "elevator v2|3409426": "fuel:jrivero/Elevator v2",
+  "advanced plane v2|494974": "fuel:jrivero/Advanced Plane v2",
+  "mbari tethys lrauv v2|4981441": "fuel:jrivero/MBARI Tethys LRAUV v2",
+  "kinematic_workshop_arm|412991": "fuel:jrivero/kinematic_workshop_arm",
+  "kinematic_workshop_arena_wall|86664": "fuel:jrivero/kinematic_workshop_arena_wall",
+  "kinematic_workshop_ball|59866": "fuel:jrivero/kinematic_workshop_ball",
+  "kinematic_workshop_block_blue|49381": "fuel:jrivero/kinematic_workshop_block_blue",
+  "kinematic_workshop_block_light|50979": "fuel:jrivero/kinematic_workshop_block_light",
+  "kinematic_workshop_can|55542": "fuel:jrivero/kinematic_workshop_can",
+  "kinematic_workshop_carousel|182581": "fuel:jrivero/kinematic_workshop_carousel",
+  "kinematic_workshop_carousel_wall|74081": "fuel:jrivero/kinematic_workshop_carousel_wall",
+  "kinematic_workshop_crate_blue|52901": "fuel:jrivero/kinematic_workshop_crate_blue",
+  "kinematic_workshop_crate_large|53217": "fuel:jrivero/kinematic_workshop_crate_large",
+  "kinematic_workshop_crate_light|55002": "fuel:jrivero/kinematic_workshop_crate_light",
+  "kinematic_workshop_crate_medium|55112": "fuel:jrivero/kinematic_workshop_crate_medium",
+  "kinematic_workshop_crate_small|54729": "fuel:jrivero/kinematic_workshop_crate_small",
+  "kinematic_workshop_ferry|145191": "fuel:jrivero/kinematic_workshop_ferry",
+  "construction cone|1736254": "fuel:jrivero/Construction Cone",
+  "backpack|2122512": "fuel:jrivero/Backpack",
+  "construction barrel|3350846": "fuel:jrivero/Construction Barrel",
+  "coke|7288141": "fuel:jrivero/Coke",
+  "extinguisher|588260": "fuel:jrivero/Extinguisher",
+  "fire extinguisher|707710": "fuel:jrivero/Fire Extinguisher",
+  "aws_robomaker_warehouse_trashcanc_01|379732": "fuel:jrivero/aws_robomaker_warehouse_TrashCanC_01",
+  "toolbox|2262052": "fuel:jrivero/Toolbox",
+  "phone|1243299": "fuel:jrivero/Phone",
+  "samsung j8 black|515098": "fuel:jrivero/Samsung J8 Black",
+  "atmos|1751519": "fuel:ekrantz/atmos",
+  "atmos_dual|1918405": "fuel:ekrantz/atmos_dual",
+  "double pendulum with base|488879": "fuel:jrivero/Double pendulum with base",
+  "sensor housings|1208565": "fuel:jrivero/Sensor housings",
+  "overcast sky|7835856": "fuel:jrivero/Overcast Sky",
+  "polished concrete floor|1269001": "fuel:jrivero/Polished Concrete Floor"
  }
 }

@@ -12,25 +12,23 @@
   },
   "wertvoll": {
    "quelle": "kategorie:Category:Valued_images_sorted_by_promotion_date",
-   "weiter": {
-    "gcmcontinue": "20250617130108|4235216",
-    "continue": "gcmcontinue||"
-   },
-   "seiten": 1083,
-   "fertig": false,
+   "weiter": null,
+   "seiten": 1132,
+   "fertig": true,
    "runde": 1,
-   "zuletzt": "2026-12-06T12:04:25.557Z"
+   "zuletzt": "2026-12-07T13:23:03.686Z",
+   "fertigAm": "2026-12-07"
   },
   "qualitaet": {
    "quelle": "kategorie:Category:Quality_images",
    "weiter": {
-    "gcmcontinue": "20251122052107|138405510",
+    "gcmcontinue": "20250829051901|171262981",
     "continue": "gcmcontinue||"
    },
-   "seiten": 1083,
+   "seiten": 1322,
    "fertig": false,
    "runde": 1,
-   "zuletzt": "2026-12-06T12:04:27.548Z"
+   "zuletzt": "2026-12-07T13:29:30.504Z"
   },
   "clipart": {
    "quelle": "kategorie:Category:PD_OpenClipart",
@@ -46,27 +44,27 @@
    "weiter": null,
    "seiten": 4,
    "fertig": true,
-   "runde": 1,
-   "zuletzt": "2026-11-23T13:28:04.746Z",
-   "fertigAm": "2026-11-23"
+   "runde": 2,
+   "zuletzt": "2026-12-07T13:19:17.679Z",
+   "fertigAm": "2026-12-07"
   },
   "kacheltexturen": {
    "quelle": "kategorie:Category:Tileable_textures",
    "weiter": null,
    "seiten": 6,
    "fertig": true,
-   "runde": 1,
-   "zuletzt": "2026-11-23T13:32:01.601Z",
-   "fertigAm": "2026-11-23"
+   "runde": 2,
+   "zuletzt": "2026-12-07T13:19:26.688Z",
+   "fertigAm": "2026-12-07"
   },
   "nahtlose-muster": {
    "quelle": "kategorie:Category:Seamless_patterns",
    "weiter": null,
    "seiten": 2,
    "fertig": true,
-   "runde": 1,
-   "zuletzt": "2026-11-23T13:24:01.920Z",
-   "fertigAm": "2026-11-23"
+   "runde": 2,
+   "zuletzt": "2026-12-07T13:19:08.683Z",
+   "fertigAm": "2026-12-07"
   },
   "3d": {
    "quelle": "suche:filetype:3d -intitle:Noto",

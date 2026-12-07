@@ -40,9 +40,10 @@
    "zuletzt": "2026-12-05T11:58:41.805Z"
   },
   "forest": {
-   "offset": 4500,
-   "fertig": false,
-   "zuletzt": "2026-12-06T11:57:15.943Z"
+   "offset": 5700,
+   "fertig": true,
+   "zuletzt": "2026-12-07T13:20:33.397Z",
+   "fehler": "cirrussearch-too-busy-error"
   },
   "clouds": {
    "offset": 2400,
@@ -80,9 +81,9 @@
    "zuletzt": "2026-11-26T21:31:31.762Z"
   },
   "fire": {
-   "offset": 4500,
-   "fertig": false,
-   "zuletzt": "2026-12-06T11:57:18.918Z"
+   "offset": 4600,
+   "fertig": true,
+   "zuletzt": "2026-12-07T13:19:18.967Z"
   },
   "city traffic": {
    "offset": 150,
@@ -125,9 +126,10 @@
    "zuletzt": "2026-11-30T13:38:03.602Z"
   },
   "space": {
-   "offset": 4450,
-   "fertig": false,
-   "zuletzt": "2026-12-06T11:57:13.201Z"
+   "offset": 4700,
+   "fertig": true,
+   "zuletzt": "2026-12-07T13:19:33.409Z",
+   "fehler": "cirrussearch-too-busy-error"
   },
   "rocket launch": {
    "offset": 1300,
