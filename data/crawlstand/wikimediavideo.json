@@ -1,155 +1,152 @@
 {
  "version": 1,
- "zyklus": 1,
- "zyklusStart": "2026-11-23",
+ "zyklus": 2,
+ "zyklusStart": "2026-12-08",
  "begriffe": {
   "drone footage": {
-   "offset": 300,
-   "fertig": true,
-   "zuletzt": "2026-11-26T21:30:53.593Z"
+   "offset": 200,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:28:01.841Z"
   },
   "aerial view": {
-   "offset": 100,
-   "fertig": true,
-   "zuletzt": "2026-11-23T13:39:02.644Z",
-   "fehler": "cirrussearch-too-busy-error"
+   "offset": 200,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:28:05.060Z"
   },
   "timelapse": {
-   "offset": 3000,
-   "fertig": true,
-   "zuletzt": "2026-12-05T11:58:22.930Z"
+   "offset": 200,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:28:07.913Z"
   },
   "slow motion": {
-   "offset": 700,
-   "fertig": true,
-   "zuletzt": "2026-11-29T11:56:43.587Z"
+   "offset": 200,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:28:11.032Z"
   },
   "waterfall": {
-   "offset": 1500,
-   "fertig": true,
-   "zuletzt": "2026-12-03T02:11:59.256Z"
+   "offset": 200,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:28:14.201Z"
   },
   "ocean waves": {
-   "offset": 300,
-   "fertig": true,
-   "zuletzt": "2026-11-26T21:31:05.888Z"
+   "offset": 200,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:28:17.234Z"
   },
   "river": {
-   "offset": 3050,
-   "fertig": true,
-   "zuletzt": "2026-12-05T11:58:41.805Z"
+   "offset": 200,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:28:19.867Z"
   },
   "forest": {
-   "offset": 5700,
-   "fertig": true,
-   "zuletzt": "2026-12-07T13:20:33.397Z",
-   "fehler": "cirrussearch-too-busy-error"
+   "offset": 200,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:28:22.951Z"
   },
   "clouds": {
-   "offset": 2400,
-   "fertig": true,
-   "zuletzt": "2026-12-04T04:19:18.103Z"
+   "offset": 200,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:28:25.833Z"
   },
   "sunset": {
-   "offset": 400,
-   "fertig": true,
-   "zuletzt": "2026-11-28T15:33:46.270Z"
+   "offset": 200,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:28:29.132Z"
   },
   "snow": {
-   "offset": 1500,
-   "fertig": true,
-   "zuletzt": "2026-12-03T02:12:07.530Z"
+   "offset": 200,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:28:31.867Z"
   },
   "thunderstorm": {
-   "offset": 1200,
-   "fertig": true,
-   "zuletzt": "2026-12-01T21:01:31.521Z"
+   "offset": 200,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:28:33.895Z"
   },
   "volcano": {
-   "offset": 450,
-   "fertig": true,
-   "zuletzt": "2026-11-28T15:34:56.209Z"
+   "offset": 200,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:28:36.953Z"
   },
   "aurora": {
-   "offset": 700,
-   "fertig": true,
-   "zuletzt": "2026-11-29T11:57:03.485Z"
+   "offset": 150,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:27:14.071Z"
   },
   "fireworks": {
-   "offset": 300,
-   "fertig": true,
-   "zuletzt": "2026-11-26T21:31:31.762Z"
+   "offset": 150,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:27:16.939Z"
   },
   "fire": {
-   "offset": 4600,
-   "fertig": true,
-   "zuletzt": "2026-12-07T13:19:18.967Z"
+   "offset": 150,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:27:19.933Z"
   },
   "city traffic": {
    "offset": 150,
-   "fertig": true,
-   "zuletzt": "2026-11-26T21:27:38.777Z"
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:27:22.894Z"
   },
   "night city": {
-   "offset": 700,
-   "fertig": true,
-   "zuletzt": "2026-11-29T11:57:10.693Z"
+   "offset": 150,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:27:25.836Z"
   },
   "train": {
-   "offset": 3850,
-   "fertig": true,
-   "zuletzt": "2026-12-06T11:55:30.545Z"
+   "offset": 150,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:27:29.018Z"
   },
   "aircraft": {
-   "offset": 1750,
-   "fertig": true,
-   "zuletzt": "2026-12-03T02:14:10.362Z"
+   "offset": 150,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:27:31.905Z"
   },
   "birds": {
-   "offset": 2850,
-   "fertig": true,
-   "zuletzt": "2026-12-05T11:57:40.840Z"
+   "offset": 150,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:27:34.860Z"
   },
   "wildlife": {
-   "offset": 1250,
-   "fertig": true,
-   "zuletzt": "2026-12-01T21:02:32.397Z"
+   "offset": 150,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:27:37.829Z"
   },
   "insects": {
-   "offset": 1850,
-   "fertig": true,
-   "zuletzt": "2026-12-03T02:14:50.369Z"
+   "offset": 150,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:27:40.807Z"
   },
   "underwater": {
-   "offset": 950,
-   "fertig": true,
-   "zuletzt": "2026-11-30T13:38:03.602Z"
+   "offset": 150,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:27:43.939Z"
   },
   "space": {
-   "offset": 4700,
-   "fertig": true,
-   "zuletzt": "2026-12-07T13:19:33.409Z",
-   "fehler": "cirrussearch-too-busy-error"
+   "offset": 150,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:27:46.911Z"
   },
   "rocket launch": {
-   "offset": 1300,
-   "fertig": true,
-   "zuletzt": "2026-12-01T21:03:22.335Z"
+   "offset": 150,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:27:49.987Z"
   },
   "microscopy": {
-   "offset": 550,
-   "fertig": true,
-   "zuletzt": "2026-11-29T11:54:52.853Z"
+   "offset": 150,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:27:53.221Z"
   },
   "3d animation": {
-   "offset": 300,
-   "fertig": true,
-   "zuletzt": "2026-11-26T21:32:08.011Z"
+   "offset": 150,
+   "fertig": false,
+   "zuletzt": "2026-12-08T14:27:55.966Z"
   },
   "newsreel": {
    "offset": 100,
    "fertig": true,
-   "zuletzt": "2026-11-23T13:47:07.396Z"
+   "zuletzt": "2026-12-08T14:27:58.680Z"
   }
  }
 }
