@@ -1,11 +1,11 @@
 # Rechteprüfung Musik
 
-Stand 2026-12-08. 54104 Musikeinträge, davon 136 noch nicht geprüft.
+Stand 2026-12-09. 54282 Musikeinträge, davon 138 noch nicht geprüft.
 Eine CC-Lizenz bei Jamendo, im Internet Archive oder auf Commons ist eine Angabe des Hochladers. Diese Prüfung findet
 nur den offensichtlichen Fall: Der Titel ist ein bekanntes, noch geschütztes Lied (Urheber leben oder sind vor weniger
 als 70 Jahren gestorben), hochgeladen von jemandem, der nicht zu den Urhebern gehört. Grundlage ist MusicBrainz.
 
-## Ausgeblendet (36)
+## Ausgeblendet (38)
 
 Bekannte Lieder mit vielen Aufnahmen. Sie erscheinen nicht im Katalog. Ist ein Eintrag doch in Ordnung, die ID in
 `crawler/config.json` unter `"rechte": { "freigegeben": [] }` eintragen.
@@ -45,11 +45,13 @@ Bekannte Lieder mit vielen Aufnahmen. Sie erscheinen nicht im Katalog. Ist ein E
 | Jingle bell rock | MonacoLorenzo | [Jamendo](https://www.jamendo.com/track/1170300) | „Jingle Bell Rock“ von Joe Beal, Jim Boothe, 324 Aufnahmen bei MusicBrainz | `openverse:audio/22a0cd91-ad66-4c36-ac70-c6d7a3b5c47d` |
 | The return of the king | zero-project | [Jamendo](https://www.jamendo.com/track/1901345) | „The Return of the King“ von J.R.R. Tolkien, 618 Aufnahmen bei MusicBrainz | `openverse:audio/5f49e44a-f2bb-478c-8405-d2135485873e` |
 | TRANS EUROPE EXPRESS | PATROUX | [Jamendo](https://www.jamendo.com/track/800960) | „Trans‐Europe Express“ von Ralf Hütter, Emil Schult, 122 Aufnahmen bei MusicBrainz | `openverse:audio/6d99f435-c874-42d0-b3c9-a062b300d8d1` |
+| When I look into your eyes | Lfete | [Jamendo](https://www.jamendo.com/track/1562553) | „When I Look Into Your Eyes“ von CJ Snare, Bill Leverty, 23 Aufnahmen bei MusicBrainz | `openverse:audio/717ca85b-fb64-4cd6-8190-bfa750585059` |
 | let it rock | Kate Orange | [Jamendo](https://www.jamendo.com/track/1114318) | „Let It Rock“ von Chuck Berry, 276 Aufnahmen bei MusicBrainz | `openverse:audio/a5e066ce-1ccb-47fc-a4e7-84982790c582` |
 | You Rock My World | White Noise | [Jamendo](https://www.jamendo.com/track/961583) | „You Rock My World“ von Fred Jerkins, Rodney Jerkins, Michael Jackson, LaShawn Daniels, Nora Payne, 33 Aufnahmen bei MusicBrainz | `openverse:audio/c03bae4b-ba69-4c60-8b48-0c15d16fe8be` |
 | Forgiven Not Forgotten | Jahzzar | [Jamendo](https://www.jamendo.com/track/1181204) | „Forgiven, Not Forgotten“ von Sharon Corr, Jim Corr, Caroline Corr, Andrea Corr, 29 Aufnahmen bei MusicBrainz | `openverse:audio/c699563e-7ec9-4e19-a7c5-14b08e5fbc0a` |
+| Hangar 18 | TOUCHING THE SPINE | [Jamendo](https://www.jamendo.com/track/1091894) | „Hangar 18“ von Dave Mustaine, 59 Aufnahmen bei MusicBrainz | `openverse:audio/f4a46023-6860-4a00-a6e8-59f13042b7ca` |
 
-## Zum Ansehen (476)
+## Zum Ansehen (478)
 
 Geschütztes Werk mit wenigen Aufnahmen oder ein Hinweis auf ein Cover. Sie bleiben im Katalog. Wer einen Treffer
 bestätigt, trägt die ID mit Grund in `data/gesperrt.json` ein.
@@ -521,12 +523,14 @@ bestätigt, trägt die ID mit Grund in `data/gesperrt.json` ein.
 | Winter_Kills | B.L.Underwood | [Internet Archive](https://archive.org/details/Winter_Kills) | „Winter Kills“ von Alison Moyet, 17 Aufnahmen bei MusicBrainz | `internetarchive:Winter_Kills` |
 | Game of Life - Hip Hop Mix | Hasenchat | [Jamendo](https://www.jamendo.com/track/995510) | „Game of Life“ von Mats Haugen, Michael Eriksen, 4 Aufnahmen bei MusicBrainz | `openverse:audio/0513dd78-107a-4e16-9a97-92ad7d14d6a2` |
 | Hard rock | Sátrapa | [Jamendo](https://www.jamendo.com/track/1331955) | „Hard Rock“ von Jean-Luc de Meyer, Richard Jonckheere, Daniel Bressanutti, Patrick Codenys, 3 Aufnahmen bei MusicBrainz | `openverse:audio/0b3cc182-c0bf-4890-b58f-dd9549a87e8a` |
+| Gran Torino | The Orange | [Jamendo](https://www.jamendo.com/track/694151) | „Gran Torino“ von Jamie Cullum, 3 Aufnahmen bei MusicBrainz | `openverse:audio/35fe5841-29f8-4f3b-aba8-f7ef6b90e123` |
 | Rock | Michael Moore | [Jamendo](https://www.jamendo.com/track/40206) | „Rock“ von Domingo S. Ortiz, John Bell, Dave Schools, Todd Nance, Michael Houser, 22 Aufnahmen bei MusicBrainz | `openverse:audio/5de25dd1-47ec-4180-8814-d0cc3f77a9b4` |
 | rock | Blackpaper | [Jamendo](https://www.jamendo.com/track/160919) | „Rock“ von Domingo S. Ortiz, John Bell, Dave Schools, Todd Nance, Michael Houser, 22 Aufnahmen bei MusicBrainz | `openverse:audio/7eabb2cc-2957-47e0-9fed-593933741fb7` |
 | La La La song (Electronic beat time and dream sequence) | Lorenzo's Music | [Jamendo](https://www.jamendo.com/track/1574895) | „La La La Song“ von Vanessa Paradis, Gerry DeVeaux, 3 Aufnahmen bei MusicBrainz | `openverse:audio/864be72b-5e87-49c9-9d75-81ac02a3aed9` |
 | Stay together (Rock cover) | Applewise | [Jamendo](https://www.jamendo.com/track/540313) | Titel oder Beschreibung nennt ein Cover | `openverse:audio/88c9cd96-24ad-4941-8971-12191b27b37d` |
 | Rock | txm | [Jamendo](https://www.jamendo.com/track/185858) | „Rock“ von Domingo S. Ortiz, John Bell, Dave Schools, Todd Nance, Michael Houser, 22 Aufnahmen bei MusicBrainz | `openverse:audio/8af397e2-43ba-4506-9749-2849afe9c0e2` |
 | Rock | sergei | [Jamendo](https://www.jamendo.com/track/1039162) | „Rock“ von Domingo S. Ortiz, John Bell, Dave Schools, Todd Nance, Michael Houser, 22 Aufnahmen bei MusicBrainz | `openverse:audio/94a06228-0465-4d60-b4b4-ada5c86e1d19` |
+| Time ( Electro Mix ) | Hasenchat | [Jamendo](https://www.jamendo.com/track/1329626) | „Time“ von David Gilmour, Nick Mason, Roger Waters, Richard Wright, 467 Aufnahmen bei MusicBrainz | `openverse:audio/a40acf6d-69ab-4865-960e-546564a590c2` |
 | Rock | Jeppoe | [Jamendo](https://www.jamendo.com/track/772731) | „Rock“ von Domingo S. Ortiz, John Bell, Dave Schools, Todd Nance, Michael Houser, 22 Aufnahmen bei MusicBrainz | `openverse:audio/aab78e53-eebb-420b-9691-f6ebf1635a7f` |
 | Space Rock | StatueOfDiveo | [Jamendo](https://www.jamendo.com/track/1130371) | „Space Rock“ von Rivers Cuomo, 3 Aufnahmen bei MusicBrainz | `openverse:audio/b3a90f6d-434c-4a6c-98e0-5940e5de9024` |
 | Rock and roll boy | SOB Pariassound | [Jamendo](https://www.jamendo.com/track/429907) | „Rock and Roll Boy“ von Jonathan Coulton, 3 Aufnahmen bei MusicBrainz | `openverse:audio/be1c1854-f1a8-472d-818e-802a36947ac2` |
