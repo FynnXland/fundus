@@ -1,6 +1,6 @@
 # Rechteprüfung Musik
 
-Stand 2026-12-09. 54282 Musikeinträge, davon 138 noch nicht geprüft.
+Stand 2026-12-10. 54286 Musikeinträge, davon 138 noch nicht geprüft.
 Eine CC-Lizenz bei Jamendo, im Internet Archive oder auf Commons ist eine Angabe des Hochladers. Diese Prüfung findet
 nur den offensichtlichen Fall: Der Titel ist ein bekanntes, noch geschütztes Lied (Urheber leben oder sind vor weniger
 als 70 Jahren gestorben), hochgeladen von jemandem, der nicht zu den Urhebern gehört. Grundlage ist MusicBrainz.

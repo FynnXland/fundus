@@ -22,22 +22,22 @@
   "qualitaet": {
    "quelle": "kategorie:Category:Quality_images",
    "weiter": {
-    "gcmcontinue": "20250620050212|149645642",
+    "gcmcontinue": "20250620032435|145673436",
     "continue": "gcmcontinue||"
    },
-   "seiten": 1922,
+   "seiten": 2162,
    "fertig": false,
    "runde": 1,
-   "zuletzt": "2026-12-09T16:50:11.661Z"
+   "zuletzt": "2026-12-10T18:18:19.970Z"
   },
   "clipart": {
    "quelle": "kategorie:Category:PD_OpenClipart",
    "weiter": null,
    "seiten": 60,
    "fertig": true,
-   "runde": 1,
-   "zuletzt": "2026-11-26T21:34:18.313Z",
-   "fertigAm": "2026-11-26"
+   "runde": 2,
+   "zuletzt": "2026-12-10T18:09:37.281Z",
+   "fertigAm": "2026-12-10"
   },
   "clipart-openclipart": {
    "quelle": "kategorie:Category:Images_from_openclipart.org",

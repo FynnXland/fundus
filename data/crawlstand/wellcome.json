@@ -2,88 +2,88 @@
  "version": 1,
  "straenge": {
   "pdm-bilder-vor-1600": {
-   "weiter": null,
-   "fertig": true,
-   "fertigAm": "2026-11-26",
-   "seiten": 5
+   "weiter": 4,
+   "fertig": false,
+   "fertigAm": null,
+   "seiten": 3
   },
   "pdm-bilder-1600er": {
-   "weiter": null,
-   "fertig": true,
-   "fertigAm": "2026-11-26",
-   "seiten": 19
+   "weiter": 4,
+   "fertig": false,
+   "fertigAm": null,
+   "seiten": 3
   },
   "pdm-bilder-1700er": {
-   "weiter": null,
-   "fertig": true,
-   "fertigAm": "2026-11-26",
-   "seiten": 57
+   "weiter": 4,
+   "fertig": false,
+   "fertigAm": null,
+   "seiten": 3
   },
   "pdm-bilder-1800-1849": {
-   "weiter": null,
-   "fertig": true,
-   "fertigAm": "2026-11-26",
-   "seiten": 91
+   "weiter": 4,
+   "fertig": false,
+   "fertigAm": null,
+   "seiten": 3
   },
   "pdm-bilder-1850-1899": {
-   "weiter": null,
-   "fertig": true,
-   "fertigAm": "2026-11-26",
-   "seiten": 57
+   "weiter": 4,
+   "fertig": false,
+   "fertigAm": null,
+   "seiten": 3
   },
   "pdm-bilder-1900-1949": {
-   "weiter": null,
-   "fertig": true,
-   "fertigAm": "2026-11-26",
-   "seiten": 17
+   "weiter": 4,
+   "fertig": false,
+   "fertigAm": null,
+   "seiten": 3
   },
   "pdm-bilder-ab-1950": {
-   "weiter": null,
-   "fertig": true,
-   "fertigAm": "2026-11-26",
-   "seiten": 5
+   "weiter": 4,
+   "fertig": false,
+   "fertigAm": null,
+   "seiten": 3
   },
   "pdm-bilder-alle": {
-   "weiter": null,
-   "fertig": true,
-   "fertigAm": "2026-11-26",
-   "seiten": 100
+   "weiter": 4,
+   "fertig": false,
+   "fertigAm": null,
+   "seiten": 3
   },
   "pdm-digital": {
-   "weiter": null,
-   "fertig": true,
-   "fertigAm": "2026-11-26",
-   "seiten": 51
+   "weiter": 4,
+   "fertig": false,
+   "fertigAm": null,
+   "seiten": 3
   },
   "pdm-handschriften": {
-   "weiter": null,
-   "fertig": true,
-   "fertigAm": "2026-11-26",
-   "seiten": 32
+   "weiter": 4,
+   "fertig": false,
+   "fertigAm": null,
+   "seiten": 3
   },
   "by-digital": {
-   "weiter": null,
-   "fertig": true,
-   "fertigAm": "2026-11-26",
-   "seiten": 100
+   "weiter": 4,
+   "fertig": false,
+   "fertigAm": null,
+   "seiten": 3
   },
   "by-handschriften": {
-   "weiter": null,
-   "fertig": true,
-   "fertigAm": "2026-11-26",
-   "seiten": 87
+   "weiter": 4,
+   "fertig": false,
+   "fertigAm": null,
+   "seiten": 3
   },
   "by-bilder": {
-   "weiter": null,
-   "fertig": true,
-   "fertigAm": "2026-11-26",
-   "seiten": 5
+   "weiter": 3,
+   "fertig": false,
+   "fertigAm": null,
+   "seiten": 2
   },
   "cc0-digital": {
-   "weiter": null,
-   "fertig": true,
-   "fertigAm": "2026-11-26",
-   "seiten": 9
+   "weiter": 3,
+   "fertig": false,
+   "fertigAm": null,
+   "seiten": 2
   }
  }
 }

@@ -9,24 +9,24 @@
    "zuletzt": "2026-12-09T16:42:14.636Z"
   },
   "aerial view": {
-   "offset": 350,
+   "offset": 600,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:42:17.950Z"
+   "zuletzt": "2026-12-10T18:10:51.794Z"
   },
   "timelapse": {
-   "offset": 350,
+   "offset": 600,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:42:20.998Z"
+   "zuletzt": "2026-12-10T18:10:53.665Z"
   },
   "slow motion": {
-   "offset": 350,
+   "offset": 600,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:42:23.789Z"
+   "zuletzt": "2026-12-10T18:10:57.016Z"
   },
   "waterfall": {
-   "offset": 350,
+   "offset": 600,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:42:27.095Z"
+   "zuletzt": "2026-12-10T18:11:00.734Z"
   },
   "ocean waves": {
    "offset": 300,
@@ -34,44 +34,44 @@
    "zuletzt": "2026-12-09T16:42:29.851Z"
   },
   "river": {
-   "offset": 350,
+   "offset": 600,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:42:32.881Z"
+   "zuletzt": "2026-12-10T18:11:03.627Z"
   },
   "forest": {
-   "offset": 350,
+   "offset": 600,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:42:35.942Z"
+   "zuletzt": "2026-12-10T18:11:06.609Z"
   },
   "clouds": {
-   "offset": 350,
+   "offset": 600,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:42:38.921Z"
+   "zuletzt": "2026-12-10T18:11:09.557Z"
   },
   "sunset": {
-   "offset": 350,
-   "fertig": false,
-   "zuletzt": "2026-12-09T16:42:41.937Z"
+   "offset": 400,
+   "fertig": true,
+   "zuletzt": "2026-12-10T18:08:01.810Z"
   },
   "snow": {
-   "offset": 350,
+   "offset": 550,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:42:44.948Z"
+   "zuletzt": "2026-12-10T18:10:09.630Z"
   },
   "thunderstorm": {
-   "offset": 350,
+   "offset": 550,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:42:48.094Z"
+   "zuletzt": "2026-12-10T18:10:12.755Z"
   },
   "volcano": {
-   "offset": 350,
-   "fertig": false,
-   "zuletzt": "2026-12-09T16:42:50.990Z"
+   "offset": 450,
+   "fertig": true,
+   "zuletzt": "2026-12-10T18:09:14.646Z"
   },
   "aurora": {
-   "offset": 350,
+   "offset": 550,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:42:54.202Z"
+   "zuletzt": "2026-12-10T18:10:15.873Z"
   },
   "fireworks": {
    "offset": 300,
@@ -79,9 +79,9 @@
    "zuletzt": "2026-12-09T16:42:56.763Z"
   },
   "fire": {
-   "offset": 350,
+   "offset": 550,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:42:59.944Z"
+   "zuletzt": "2026-12-10T18:10:18.729Z"
   },
   "city traffic": {
    "offset": 150,
@@ -89,54 +89,54 @@
    "zuletzt": "2026-12-09T16:38:56.721Z"
   },
   "night city": {
-   "offset": 350,
+   "offset": 550,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:43:02.836Z"
+   "zuletzt": "2026-12-10T18:10:21.745Z"
   },
   "train": {
-   "offset": 350,
+   "offset": 550,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:43:06.000Z"
+   "zuletzt": "2026-12-10T18:10:24.578Z"
   },
   "aircraft": {
-   "offset": 350,
+   "offset": 550,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:43:08.906Z"
+   "zuletzt": "2026-12-10T18:10:27.728Z"
   },
   "birds": {
-   "offset": 350,
+   "offset": 550,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:43:11.913Z"
+   "zuletzt": "2026-12-10T18:10:30.659Z"
   },
   "wildlife": {
-   "offset": 350,
+   "offset": 550,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:43:15.061Z"
+   "zuletzt": "2026-12-10T18:10:33.599Z"
   },
   "insects": {
-   "offset": 350,
+   "offset": 550,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:43:18.174Z"
+   "zuletzt": "2026-12-10T18:10:36.612Z"
   },
   "underwater": {
-   "offset": 350,
+   "offset": 550,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:43:21.154Z"
+   "zuletzt": "2026-12-10T18:10:39.636Z"
   },
   "space": {
-   "offset": 350,
+   "offset": 550,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:43:24.163Z"
+   "zuletzt": "2026-12-10T18:10:42.701Z"
   },
   "rocket launch": {
-   "offset": 350,
+   "offset": 550,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:43:27.023Z"
+   "zuletzt": "2026-12-10T18:10:45.642Z"
   },
   "microscopy": {
-   "offset": 350,
+   "offset": 550,
    "fertig": false,
-   "zuletzt": "2026-12-09T16:43:29.880Z"
+   "zuletzt": "2026-12-10T18:10:48.723Z"
   },
   "3d animation": {
    "offset": 300,
