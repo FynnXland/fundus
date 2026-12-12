@@ -68,12 +68,14 @@
   },
   "3d": {
    "quelle": "suche:filetype:3d -intitle:Noto",
-   "weiter": null,
-   "seiten": 156,
-   "fertig": true,
-   "runde": 1,
-   "zuletzt": "2026-11-28T15:42:39.869Z",
-   "fertigAm": "2026-11-28"
+   "weiter": {
+    "gsroffset": 700,
+    "continue": "gsroffset||"
+   },
+   "seiten": 14,
+   "fertig": false,
+   "runde": 2,
+   "zuletzt": "2026-12-12T18:18:53.106Z"
   }
  }
 }
