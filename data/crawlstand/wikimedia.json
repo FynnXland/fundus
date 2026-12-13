@@ -22,13 +22,13 @@
   "qualitaet": {
    "quelle": "kategorie:Category:Quality_images",
    "weiter": {
-    "gcmcontinue": "20250619234557|137098017",
+    "gcmcontinue": "20250619220102|133016081",
     "continue": "gcmcontinue||"
    },
-   "seiten": 2462,
+   "seiten": 2618,
    "fertig": false,
    "runde": 1,
-   "zuletzt": "2026-12-11T19:43:47.922Z"
+   "zuletzt": "2026-12-13T17:48:19.053Z"
   },
   "clipart": {
    "quelle": "kategorie:Category:PD_OpenClipart",
@@ -68,14 +68,12 @@
   },
   "3d": {
    "quelle": "suche:filetype:3d -intitle:Noto",
-   "weiter": {
-    "gsroffset": 700,
-    "continue": "gsroffset||"
-   },
-   "seiten": 14,
-   "fertig": false,
+   "weiter": null,
+   "seiten": 158,
+   "fertig": true,
    "runde": 2,
-   "zuletzt": "2026-12-12T18:18:53.106Z"
+   "zuletzt": "2026-12-13T17:43:29.450Z",
+   "fertigAm": "2026-12-13"
   }
  }
 }

@@ -1,9 +1,9 @@
 {
  "version": 1,
  "strang": {
-  "weiter": 15000,
+  "weiter": 20000,
   "fertig": false,
   "fertigAm": null,
-  "seiten": 75
+  "seiten": 100
  }
 }

@@ -1,6 +1,6 @@
 # Rechteprüfung Musik
 
-Stand 2026-12-12. 54265 Musikeinträge, davon 138 noch nicht geprüft.
+Stand 2026-12-13. 54339 Musikeinträge, davon 146 noch nicht geprüft.
 Eine CC-Lizenz bei Jamendo, im Internet Archive oder auf Commons ist eine Angabe des Hochladers. Diese Prüfung findet
 nur den offensichtlichen Fall: Der Titel ist ein bekanntes, noch geschütztes Lied (Urheber leben oder sind vor weniger
 als 70 Jahren gestorben), hochgeladen von jemandem, der nicht zu den Urhebern gehört. Grundlage ist MusicBrainz.
@@ -51,7 +51,7 @@ Bekannte Lieder mit vielen Aufnahmen. Sie erscheinen nicht im Katalog. Ist ein E
 | Forgiven Not Forgotten | Jahzzar | [Jamendo](https://www.jamendo.com/track/1181204) | „Forgiven, Not Forgotten“ von Sharon Corr, Jim Corr, Caroline Corr, Andrea Corr, 29 Aufnahmen bei MusicBrainz | `openverse:audio/c699563e-7ec9-4e19-a7c5-14b08e5fbc0a` |
 | Hangar 18 | TOUCHING THE SPINE | [Jamendo](https://www.jamendo.com/track/1091894) | „Hangar 18“ von Dave Mustaine, 59 Aufnahmen bei MusicBrainz | `openverse:audio/f4a46023-6860-4a00-a6e8-59f13042b7ca` |
 
-## Zum Ansehen (478)
+## Zum Ansehen (481)
 
 Geschütztes Werk mit wenigen Aufnahmen oder ein Hinweis auf ein Cover. Sie bleiben im Katalog. Wer einen Treffer
 bestätigt, trägt die ID mit Grund in `data/gesperrt.json` ein.
@@ -522,7 +522,9 @@ bestätigt, trägt die ID mit Grund in `data/gesperrt.json` ein.
 | Lost Songs | Warfare | [Internet Archive](https://archive.org/details/WarfareLostSongs) | „Lost Songs“ von Jamie Miller, Autry Fulbright, Jason Reece, Conrad Keely, 3 Aufnahmen bei MusicBrainz | `internetarchive:WarfareLostSongs` |
 | Winter_Kills | B.L.Underwood | [Internet Archive](https://archive.org/details/Winter_Kills) | „Winter Kills“ von Alison Moyet, 17 Aufnahmen bei MusicBrainz | `internetarchive:Winter_Kills` |
 | Game of Life - Hip Hop Mix | Hasenchat | [Jamendo](https://www.jamendo.com/track/995510) | „Game of Life“ von Mats Haugen, Michael Eriksen, 4 Aufnahmen bei MusicBrainz | `openverse:audio/0513dd78-107a-4e16-9a97-92ad7d14d6a2` |
+| Love | DON VALDES | [Jamendo](https://www.jamendo.com/track/967232) | „LOVE“ von John Lennon, 108 Aufnahmen bei MusicBrainz | `openverse:audio/097cffe9-ec28-452e-b316-77c274bd0ed7` |
 | Hard rock | Sátrapa | [Jamendo](https://www.jamendo.com/track/1331955) | „Hard Rock“ von Jean-Luc de Meyer, Richard Jonckheere, Daniel Bressanutti, Patrick Codenys, 3 Aufnahmen bei MusicBrainz | `openverse:audio/0b3cc182-c0bf-4890-b58f-dd9549a87e8a` |
+| Rock all night | Christy Lamartine | [Jamendo](https://www.jamendo.com/track/1457868) | „Rock All Night“ von Robin Zander, Mark Radice, Rick Nielsen, Bun E. Carlos, 3 Aufnahmen bei MusicBrainz | `openverse:audio/1c777301-bf42-472c-9561-759eba35293f` |
 | Gran Torino | The Orange | [Jamendo](https://www.jamendo.com/track/694151) | „Gran Torino“ von Jamie Cullum, 3 Aufnahmen bei MusicBrainz | `openverse:audio/35fe5841-29f8-4f3b-aba8-f7ef6b90e123` |
 | Rock | Michael Moore | [Jamendo](https://www.jamendo.com/track/40206) | „Rock“ von Domingo S. Ortiz, John Bell, Dave Schools, Todd Nance, Michael Houser, 22 Aufnahmen bei MusicBrainz | `openverse:audio/5de25dd1-47ec-4180-8814-d0cc3f77a9b4` |
 | rock | Blackpaper | [Jamendo](https://www.jamendo.com/track/160919) | „Rock“ von Domingo S. Ortiz, John Bell, Dave Schools, Todd Nance, Michael Houser, 22 Aufnahmen bei MusicBrainz | `openverse:audio/7eabb2cc-2957-47e0-9fed-593933741fb7` |
@@ -535,4 +537,5 @@ bestätigt, trägt die ID mit Grund in `data/gesperrt.json` ein.
 | Space Rock | StatueOfDiveo | [Jamendo](https://www.jamendo.com/track/1130371) | „Space Rock“ von Rivers Cuomo, 3 Aufnahmen bei MusicBrainz | `openverse:audio/b3a90f6d-434c-4a6c-98e0-5940e5de9024` |
 | Rock and roll boy | SOB Pariassound | [Jamendo](https://www.jamendo.com/track/429907) | „Rock and Roll Boy“ von Jonathan Coulton, 3 Aufnahmen bei MusicBrainz | `openverse:audio/be1c1854-f1a8-472d-818e-802a36947ac2` |
 | Rock all night | Blind Wind | [Jamendo](https://www.jamendo.com/track/997917) | „Rock All Night“ von Robin Zander, Mark Radice, Rick Nielsen, Bun E. Carlos, 3 Aufnahmen bei MusicBrainz | `openverse:audio/cd7f1fd5-0111-4068-a9d1-db9719e1d7da` |
+| 28 Days later (John Murphy cover) | Doppelganger | [Jamendo](https://www.jamendo.com/track/1742825) | Titel oder Beschreibung nennt ein Cover | `openverse:audio/dc6e86e5-e19c-4979-842d-37718ec6d1a1` |
 | hard rock | Theo Dege | [Jamendo](https://www.jamendo.com/track/315800) | „Hard Rock“ von Jean-Luc de Meyer, Richard Jonckheere, Daniel Bressanutti, Patrick Codenys, 3 Aufnahmen bei MusicBrainz | `openverse:audio/fc5e135d-5792-43e4-bead-6fd94ae7e0bc` |
