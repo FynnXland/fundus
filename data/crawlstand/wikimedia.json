@@ -3,14 +3,12 @@
  "gruppen": {
   "exzellent": {
    "quelle": "kategorie:Category:Featured_pictures_on_Wikimedia_Commons",
-   "weiter": {
-    "gcmcontinue": "20250618032522|36700151",
-    "continue": "gcmcontinue||"
-   },
-   "seiten": 300,
-   "fertig": false,
+   "weiter": null,
+   "seiten": 461,
+   "fertig": true,
    "runde": 2,
-   "zuletzt": "2026-12-15T23:12:34.358Z"
+   "zuletzt": "2026-12-16T14:26:09.389Z",
+   "fertigAm": "2026-12-16"
   },
   "wertvoll": {
    "quelle": "kategorie:Category:Valued_images_sorted_by_promotion_date",
@@ -24,13 +22,13 @@
   "qualitaet": {
    "quelle": "kategorie:Category:Quality_images",
    "weiter": {
-    "gcmcontinue": "20250619220102|133016081",
+    "gcmcontinue": "20250619203800|129666717",
     "continue": "gcmcontinue||"
    },
-   "seiten": 2618,
+   "seiten": 2757,
    "fertig": false,
    "runde": 1,
-   "zuletzt": "2026-12-13T17:48:19.053Z"
+   "zuletzt": "2026-12-16T14:30:05.351Z"
   },
   "clipart": {
    "quelle": "kategorie:Category:PD_OpenClipart",
