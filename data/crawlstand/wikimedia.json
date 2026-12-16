@@ -3,12 +3,14 @@
  "gruppen": {
   "exzellent": {
    "quelle": "kategorie:Category:Featured_pictures_on_Wikimedia_Commons",
-   "weiter": null,
-   "seiten": 458,
-   "fertig": true,
-   "runde": 1,
-   "zuletzt": "2026-12-01T21:12:28.465Z",
-   "fertigAm": "2026-12-01"
+   "weiter": {
+    "gcmcontinue": "20250618032522|36700151",
+    "continue": "gcmcontinue||"
+   },
+   "seiten": 300,
+   "fertig": false,
+   "runde": 2,
+   "zuletzt": "2026-12-15T23:12:34.358Z"
   },
   "wertvoll": {
    "quelle": "kategorie:Category:Valued_images_sorted_by_promotion_date",

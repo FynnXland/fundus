@@ -8,34 +8,34 @@
    "seiten": 5
   },
   "pdm-bilder-1600er": {
-   "weiter": 15,
+   "weiter": 19,
    "fertig": false,
    "fertigAm": null,
-   "seiten": 14
+   "seiten": 18
   },
   "pdm-bilder-1700er": {
-   "weiter": 15,
+   "weiter": 19,
    "fertig": false,
    "fertigAm": null,
-   "seiten": 14
+   "seiten": 18
   },
   "pdm-bilder-1800-1849": {
-   "weiter": 15,
+   "weiter": 19,
    "fertig": false,
    "fertigAm": null,
-   "seiten": 14
+   "seiten": 18
   },
   "pdm-bilder-1850-1899": {
-   "weiter": 15,
+   "weiter": 19,
    "fertig": false,
    "fertigAm": null,
-   "seiten": 14
+   "seiten": 18
   },
   "pdm-bilder-1900-1949": {
-   "weiter": 15,
-   "fertig": false,
-   "fertigAm": null,
-   "seiten": 14
+   "weiter": null,
+   "fertig": true,
+   "fertigAm": "2026-12-15",
+   "seiten": 17
   },
   "pdm-bilder-ab-1950": {
    "weiter": null,
@@ -44,34 +44,34 @@
    "seiten": 5
   },
   "pdm-bilder-alle": {
-   "weiter": 15,
+   "weiter": 19,
    "fertig": false,
    "fertigAm": null,
-   "seiten": 14
+   "seiten": 18
   },
   "pdm-digital": {
-   "weiter": 14,
+   "weiter": 19,
    "fertig": false,
    "fertigAm": null,
-   "seiten": 13
+   "seiten": 18
   },
   "pdm-handschriften": {
-   "weiter": 14,
+   "weiter": 18,
    "fertig": false,
    "fertigAm": null,
-   "seiten": 13
+   "seiten": 17
   },
   "by-digital": {
-   "weiter": 14,
+   "weiter": 18,
    "fertig": false,
    "fertigAm": null,
-   "seiten": 13
+   "seiten": 17
   },
   "by-handschriften": {
-   "weiter": 14,
+   "weiter": 18,
    "fertig": false,
    "fertigAm": null,
-   "seiten": 13
+   "seiten": 17
   },
   "by-bilder": {
    "weiter": null,
