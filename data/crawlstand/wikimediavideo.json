@@ -118,9 +118,10 @@
    "fehler": "cirrussearch-too-busy-error"
   },
   "aircraft": {
-   "offset": 150,
-   "fertig": false,
-   "zuletzt": "2026-12-16T14:22:57.906Z"
+   "offset": 200,
+   "fertig": true,
+   "zuletzt": "2026-12-21T10:32:04.181Z",
+   "fehler": "cirrussearch-too-busy-error"
   },
   "birds": {
    "offset": 0,
@@ -130,13 +131,15 @@
   },
   "wildlife": {
    "offset": 150,
-   "fertig": false,
-   "zuletzt": "2026-12-16T14:23:00.907Z"
+   "fertig": true,
+   "zuletzt": "2026-12-21T10:31:59.168Z",
+   "fehler": "cirrussearch-too-busy-error"
   },
   "insects": {
-   "offset": 150,
-   "fertig": false,
-   "zuletzt": "2026-12-16T14:23:02.904Z"
+   "offset": 200,
+   "fertig": true,
+   "zuletzt": "2026-12-21T10:32:07.148Z",
+   "fehler": "cirrussearch-too-busy-error"
   },
   "underwater": {
    "offset": 0,

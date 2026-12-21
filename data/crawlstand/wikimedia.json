@@ -12,12 +12,14 @@
   },
   "wertvoll": {
    "quelle": "kategorie:Category:Valued_images_sorted_by_promotion_date",
-   "weiter": null,
-   "seiten": 1132,
-   "fertig": true,
-   "runde": 1,
-   "zuletzt": "2026-12-07T13:23:03.686Z",
-   "fertigAm": "2026-12-07"
+   "weiter": {
+    "gcmcontinue": "20250619131514|112494935",
+    "continue": "gcmcontinue||"
+   },
+   "seiten": 288,
+   "fertig": false,
+   "runde": 2,
+   "zuletzt": "2026-12-21T10:41:59.370Z"
   },
   "qualitaet": {
    "quelle": "kategorie:Category:Quality_images",
@@ -44,27 +46,27 @@
    "weiter": null,
    "seiten": 4,
    "fertig": true,
-   "runde": 2,
-   "zuletzt": "2026-12-07T13:19:17.679Z",
-   "fertigAm": "2026-12-07"
+   "runde": 3,
+   "zuletzt": "2026-12-21T10:32:25.933Z",
+   "fertigAm": "2026-12-21"
   },
   "kacheltexturen": {
    "quelle": "kategorie:Category:Tileable_textures",
    "weiter": null,
    "seiten": 6,
    "fertig": true,
-   "runde": 2,
-   "zuletzt": "2026-12-07T13:19:26.688Z",
-   "fertigAm": "2026-12-07"
+   "runde": 3,
+   "zuletzt": "2026-12-21T10:32:36.465Z",
+   "fertigAm": "2026-12-21"
   },
   "nahtlose-muster": {
    "quelle": "kategorie:Category:Seamless_patterns",
    "weiter": null,
    "seiten": 2,
    "fertig": true,
-   "runde": 2,
-   "zuletzt": "2026-12-07T13:19:08.683Z",
-   "fertigAm": "2026-12-07"
+   "runde": 3,
+   "zuletzt": "2026-12-21T10:32:14.349Z",
+   "fertigAm": "2026-12-21"
   },
   "3d": {
    "quelle": "suche:filetype:3d -intitle:Noto",

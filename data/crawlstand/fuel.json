@@ -3,7 +3,7 @@
  "strang": {
   "weiter": null,
   "fertig": true,
-  "fertigAm": "2026-12-07",
+  "fertigAm": "2026-12-21",
   "seiten": 36
  },
  "gesehen": {
@@ -2682,6 +2682,38 @@
   "double pendulum with base|488879": "fuel:jrivero/Double pendulum with base",
   "sensor housings|1208565": "fuel:jrivero/Sensor housings",
   "overcast sky|7835856": "fuel:jrivero/Overcast Sky",
-  "polished concrete floor|1269001": "fuel:jrivero/Polished Concrete Floor"
+  "polished concrete floor|1269001": "fuel:jrivero/Polished Concrete Floor",
+  "gazebo|1311355": "fuel:OpenRobotics/Gazebo",
+  "pine tree|877437": "fuel:OpenRobotics/Pine Tree",
+  "cardboard box|1022757": "fuel:OpenRobotics/Cardboard box",
+  "tunnel tile 2|463506": "fuel:OpenRobotics/Tunnel Tile 2",
+  "extinguisher|457507": "fuel:OpenRobotics/Extinguisher",
+  "tunnel tile blocker|165298": "fuel:OpenRobotics/Tunnel Tile Blocker",
+  "phone|1120084": "fuel:OpenRobotics/Phone",
+  "tunnel tile 6|499830": "fuel:OpenRobotics/Tunnel Tile 6",
+  "tunnel tile 7|376117": "fuel:OpenRobotics/Tunnel Tile 7",
+  "backpack|1778224": "fuel:OpenRobotics/Backpack",
+  "constrained tunnel tile short|123639": "fuel:OpenRobotics/Constrained Tunnel Tile Short",
+  "tunnel tile 5|433302": "fuel:OpenRobotics/Tunnel Tile 5",
+  "toolbox|1576113": "fuel:OpenRobotics/Toolbox",
+  "valve|4064310": "fuel:OpenRobotics/Valve",
+  "constrained tunnel tile tall|128840": "fuel:OpenRobotics/Constrained Tunnel Tile Tall",
+  "subt_tunnel_staging_area|5696716": "fuel:OpenRobotics/subt_tunnel_staging_area",
+  "x3 uav|21555082": "fuel:OpenRobotics/X3 UAV",
+  "rescue randy|10967121": "fuel:OpenRobotics/Rescue Randy",
+  "fire extinguisher|273944": "fuel:OpenRobotics/Fire Extinguisher",
+  "samsung j8 black|353128": "fuel:OpenRobotics/Samsung J8 Black",
+  "x4 uav config 1|4646994": "fuel:OpenRobotics/X4 UAV Config 1",
+  "tube light|6361467": "fuel:OpenRobotics/Tube Light",
+  "officechairblue|565191": "fuel:OpenRobotics/OfficeChairBlue",
+  "coke|6315187": "fuel:OpenRobotics/Coke",
+  "vendingmachine|619835": "fuel:OpenRobotics/VendingMachine",
+  "surgicaltrolleymed|860458": "fuel:OpenRobotics/SurgicalTrolleyMed",
+  "explorer_r2_sensor_config_2|4033821": "fuel:OpenRobotics/EXPLORER_R2_SENSOR_CONFIG_2",
+  "indoor lightmap|101712256": "fuel:OpenRobotics/Indoor lightmap",
+  "tunnel tile 1|103824987": "fuel:OpenRobotics/Tunnel Tile 1",
+  "mecanum lift|7524658": "fuel:OpenRobotics/Mecanum lift",
+  "deliverybot|861769": "fuel:OpenRobotics/DeliveryBot",
+  "waves|1220658": "fuel:OpenRobotics/Waves"
  }
 }
